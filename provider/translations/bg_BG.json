@@ -1,0 +1,27 @@
+{
+  "media": {
+    "folder": {
+      "my_favorites": {
+        "name": "Моите любими"
+      },
+      "my_artists": {
+        "name": "Моите изпълнители"
+      },
+      "my_albums": {
+        "name": "Моите албуми"
+      },
+      "my_playlists": {
+        "name": "Моите плейлисти"
+      },
+      "genres": {
+        "name": "Жанрове"
+      },
+      "genre": {
+        "name": "Жанрове"
+      },
+      "newbies": {
+        "name": "По жанр"
+      }
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "config_entries": {
+    "token": {
+      "label": "Token de KION Music",
+      "description": "Introduce tu token OAuth de KION Music. Consulta la documentación para saber cómo obtenerlo."
+    },
+    "quality": {
+      "label": "Calidad de audio",
+      "description": "Selecciona la calidad de audio preferida.",
+      "options": {
+        "efficient": "Eficiente (AAC ~64 kbps)",
+        "balanced": "Equilibrada (AAC ~192 kbps)",
+        "high": "Alta (MP3 ~320 kbps)",
+        "superb": "Excelente (FLAC sin pérdidas)"
+      }
+    },
+    "my_wave_max_tracks": {
+      "label": "Número máximo de canciones de Mi mezcla",
+      "description": "Número máximo de canciones que se obtendrán para la lista Mi mezcla. Los valores más bajos cargan más rápido, pero proporcionan menos canciones. Predeterminado: 150."
+    },
+    "liked_tracks_max_tracks": {
+      "label": "Número máximo de canciones en Canciones favoritas",
+      "description": "Número máximo de canciones que se mostrarán en la lista de reproducción virtual de Canciones favoritas. Los valores más altos pueden aumentar significativamente el tiempo de carga. Los valores más bajos cargan más rápido. Predeterminado: 500."
+    },
+    "transport": {
+      "label": "Transporte de streaming",
+      "description": "Cómo se obtiene el audio de KION Music. Sin cifrar (Raw) es la opción predeterminada; cambia a Cifrado (AES-CTR) solo si las canciones no se reproducen con la opción Sin cifrar.",
+      "options": {
+        "raw": "Raw (Sin cifrado)",
+        "encraw": "Cifrado (AES-CTR)"
+      }
+    },
+    "codecs": {
+      "label": "Sobrescritura de codecs",
+      "description": "Lista de codecs separada por comas para sobrescribir los valores predeterminados basados en la calidad. Déjalo vacío para usar los valores predeterminados. Ejemplo: `flac-mp4,flac,aac-mp4,aac,mp3`."
+    },
+    "base_url": {
+      "label": "URL base de la API",
+      "description": "URL base del endpoint de la API. Cámbiala solo si KION Music cambia su endpoint de la API. Valor predeterminado: {0}"
+    }
+  },
+  "setup_flow": {
+    "user": {
+      "title": "Conectar a KION Music",
+      "description": "Music Assistant necesita tu token OAuth personal de KION Music para acceder a tu cuenta y biblioteca."
+    }
+  },
+  "errors": {
+    "login_failed": "No se pudo iniciar sesión en KION Music con este token. Consulta la documentación para obtener un token OAuth nuevo."
+  },
+  "media": {
+    "folder": {
+      "my_wave": {
+        "name": "Mi mezcla"
+      },
+      "for_you": {
+        "name": "Para ti"
+      },
+      "collection": {
+        "name": "Colección"
+      },
+      "my_waves_set": {
+        "name": "Conjuntos de mezclas de IA"
+      },
+      "pinned": {
+        "name": "Fijado"
+      },
+      "history": {
+        "name": "Historial de escucha"
+      },
+      "load_more": {
+        "name": "Leer más"
+      },
+      "picks": {
+        "name": "Selecciones"
+      },
+      "waves_landing": {
+        "name": "Mezclas destacadas"
+      },
+      "my_favorites": {
+        "name": "Mis favoritos"
+      },
+      "my_artists": {
+        "name": "Mis artistas"
+      },
+      "my_albums": {
+        "name": "Mis álbumes"
+      },
+      "my_playlists": {
+        "name": "Mis listas de reproducción"
+      },
+      "activity": {
+        "name": "Actividad"
+      },
+      "era": {
+        "name": "Época"
+      },
+      "epoch": {
+        "name": "Época"
+      },
+      "genres": {
+        "name": "Géneros"
+      },
+      "genre": {
+        "name": "Géneros"
+      },
+      "top": {
+        "name": "Más populares"
+      },
+      "newbies": {
+        "name": "Por género"
+      }
+    },
+    "playlist": {
+      "my_wave": {
+        "name": "Mi mezcla"
+      },
+      "liked_tracks": {
+        "name": "Mis favoritos"
+      }
+    },
+    "recommendations": {
+      "my_wave": {
+        "name": "Mi mezcla"
+      },
+      "made_for_you": {
+        "name": "Hecho para ti"
+      },
+      "chart": {
+        "name": "Gráfico"
+      },
+      "new_releases": {
+        "name": "Nuevos lanzamientos"
+      },
+      "new_playlists": {
+        "name": "Nuevas listas de reproducción"
+      },
+      "top_picks": {
+        "name": "Selecciones destacadas"
+      },
+      "mood_mix": {
+        "name": "Mezcla de estados de ánimo"
+      },
+      "activity_mix": {
+        "name": "Mezcla de actividad"
+      },
+      "seasonal_mix": {
+        "name": "De temporada: {0}"
+      }
+    }
+  },
+  "manifest": {
+    "description": "Reproduce música, recomendaciones personalizadas y archivos FLAC sin pérdidas desde KION Music, incluyendo la radio My Wave y la sincronización de la biblioteca."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "config_entries": {
+    "my_wave_max_tracks": {
+      "label": "Número máximo de faixas na Minha Mix",
+      "description": "Número máximo de faixas a carregar para a lista de reprodução Minha Mix. Valores mais baixos carregam mais rapidamente, mas apresentam menos faixas. Padrão: 150."
+    },
+    "base_url": {
+      "description": "URL base do ponto final da API. Altere apenas se a KION Music alterar o seu ponto final da API. Valor predefinido: {0}"
+    }
+  },
+  "media": {
+    "folder": {
+      "my_wave": {
+        "name": "A Minha Mix"
+      },
+      "for_you": {
+        "name": "Para si"
+      },
+      "collection": {
+        "name": "Coleção"
+      },
+      "my_waves_set": {
+        "name": "Conjuntos de misturas IA"
+      },
+      "pinned": {
+        "name": "Fixado"
+      },
+      "history": {
+        "name": "Histórico de reprodução"
+      },
+      "load_more": {
+        "name": "Carregar mais"
+      },
+      "picks": {
+        "name": "Escolhas"
+      },
+      "mixes": {
+        "name": "Mixagens"
+      },
+      "waves_landing": {
+        "name": "Misturas em destaque"
+      },
+      "my_waves": {
+        "name": "Pessoal"
+      },
+      "my_favorites": {
+        "name": "Os meus favoritos"
+      },
+      "my_artists": {
+        "name": "Os meus Artistas"
+      },
+      "my_albums": {
+        "name": "Os meus Álbuns"
+      },
+      "my_playlists": {
+        "name": "As minhas listas de reprodução"
+      },
+      "mood": {
+        "name": "Estado de espírito"
+      },
+      "activity": {
+        "name": "Atividade"
+      },
+      "genres": {
+        "name": "Géneros"
+      },
+      "genre": {
+        "name": "Géneros"
+      },
+      "newbies": {
+        "name": "Por Género"
+      }
+    },
+    "playlist": {
+      "my_wave": {
+        "name": "A Minha Mix"
+      },
+      "liked_tracks": {
+        "name": "Os meus favoritos"
+      }
+    },
+    "recommendations": {
+      "my_wave": {
+        "name": "A Minha Mix"
+      },
+      "made_for_you": {
+        "name": "Feito para si"
+      },
+      "chart": {
+        "name": "Gráfico"
+      },
+      "new_releases": {
+        "name": "Novos Lançamentos"
+      },
+      "new_playlists": {
+        "name": "Novas listas de reprodução"
+      },
+      "top_picks": {
+        "name": "As melhores escolhas"
+      },
+      "mood_mix": {
+        "name": "Mistura de Estados de Espírito: {0}"
+      },
+      "activity_mix": {
+        "name": "Conjunto de atividades: {0}"
+      },
+      "seasonal_mix": {
+        "name": "Sazonal: {0}"
+      }
+    }
+  }
+}

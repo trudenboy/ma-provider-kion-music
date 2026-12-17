@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.15] - 2026-12-17
+
+### Fixed
+
+- KION Music is translated again in 16 languages, among them Russian, German, Dutch and Spanish. These translations used to come with the Music Assistant server, which no longer has them.
+
 ## [3.0.14] - 2026-12-15
 
 ### Changed

@@ -1,0 +1,164 @@
+{
+  "config_entries": {
+    "token": {
+      "label": "Token KION Music",
+      "description": "Zadajte svoj token OAuth KION Music. Ako ho získať, nájdete v dokumentácii."
+    },
+    "quality": {
+      "label": "Kvalita zvuku",
+      "description": "Vyberte preferovanú kvalitu zvuku.",
+      "options": {
+        "efficient": "Úsporná (AAC ~64kbps)",
+        "balanced": "Vyvážená (AAC ~192kbps)",
+        "high": "Vysoká (MP3 ~320kbps)",
+        "superb": "Vynikajúca (FLAC bezstratový)"
+      }
+    },
+    "my_wave_max_tracks": {
+      "label": "Maximálny počet skladieb v zozname Môj mix",
+      "description": "Maximálny počet skladieb načítaných pre zoznam Môj mix. Nižšie hodnoty sa načítajú rýchlejšie, ale poskytnú menej skladieb. Predvolené: 150."
+    },
+    "liked_tracks_max_tracks": {
+      "label": "Maximálny počet skladieb v Obľúbených skladbách",
+      "description": "Maximálny počet skladieb zobrazených vo virtuálnom zozname Obľúbené skladby. Vyššie hodnoty môžu výrazne predĺžiť načítavanie. Nižšie hodnoty sa načítajú rýchlejšie. Predvolené: 500."
+    },
+    "transport": {
+      "label": "Prenos streamu",
+      "description": "Režim prenosu pri streamovaní zvuku. 'raw' – priamy nešifrovaný stream (predvolené). 'encraw' – stream šifrovaný AES-CTR (záložný).",
+      "options": {
+        "raw": "Surový (nešifrovaný)",
+        "encraw": "Šifrovaný (AES-CTR)"
+      }
+    },
+    "codecs": {
+      "label": "Prepísanie kodekov",
+      "description": "Čiarkami oddelený zoznam kodekov, ktorý prepíše predvolené hodnoty podľa kvality. Ak chcete použiť predvolené, ponechajte prázdne. Príklad: 'flac-mp4,flac,aac-mp4,aac,mp3'."
+    },
+    "base_url": {
+      "label": "Základná adresa URL API",
+      "description": "Základná adresa URL koncového bodu API. Meňte len vtedy, ak KION Music zmení koncový bod svojho API. Predvolené: {0}"
+    }
+  },
+  "setup_flow": {
+    "user": {
+      "title": "Pripojenie ku KION Music",
+      "description": "Music Assistant potrebuje váš osobný token OAuth KION Music, aby sa dostal k vášmu účtu a knižnici."
+    }
+  },
+  "errors": {
+    "login_failed": "Pomocou tohto tokenu sa nepodarilo prihlásiť do KION Music. Ako získať nový token OAuth, nájdete v dokumentácii."
+  },
+  "media": {
+    "folder": {
+      "my_wave": {
+        "name": "Môj mix"
+      },
+      "for_you": {
+        "name": "Pre vás"
+      },
+      "collection": {
+        "name": "Kolekcia"
+      },
+      "my_waves_set": {
+        "name": "Sady AI mixov"
+      },
+      "pinned": {
+        "name": "Pripnuté"
+      },
+      "history": {
+        "name": "História počúvania"
+      },
+      "load_more": {
+        "name": "Načítať viac"
+      },
+      "picks": {
+        "name": "Výbery"
+      },
+      "mixes": {
+        "name": "Mixy"
+      },
+      "waves_landing": {
+        "name": "Odporúčané mixy"
+      },
+      "my_waves": {
+        "name": "Osobné"
+      },
+      "my_favorites": {
+        "name": "Moje obľúbené"
+      },
+      "my_artists": {
+        "name": "Moji interpreti"
+      },
+      "my_albums": {
+        "name": "Moje albumy"
+      },
+      "my_playlists": {
+        "name": "Moje zoznamy skladieb"
+      },
+      "mood": {
+        "name": "Nálada"
+      },
+      "activity": {
+        "name": "Aktivita"
+      },
+      "era": {
+        "name": "Éra"
+      },
+      "epoch": {
+        "name": "Éra"
+      },
+      "genres": {
+        "name": "Žánre"
+      },
+      "genre": {
+        "name": "Žánre"
+      },
+      "local": {
+        "name": "Miestne"
+      },
+      "newbies": {
+        "name": "Podľa žánru"
+      }
+    },
+    "playlist": {
+      "my_wave": {
+        "name": "Môj mix"
+      },
+      "liked_tracks": {
+        "name": "Moje obľúbené"
+      }
+    },
+    "recommendations": {
+      "my_wave": {
+        "name": "Môj mix"
+      },
+      "made_for_you": {
+        "name": "Vytvorené pre vás"
+      },
+      "chart": {
+        "name": "Rebríček"
+      },
+      "new_releases": {
+        "name": "Novinky"
+      },
+      "new_playlists": {
+        "name": "Nový zoznam skladieb"
+      },
+      "top_picks": {
+        "name": "Najlepšie výbery"
+      },
+      "mood_mix": {
+        "name": "Mix podľa nálady"
+      },
+      "activity_mix": {
+        "name": "Mix podľa aktivity"
+      },
+      "seasonal_mix": {
+        "name": "Sezónne: {0}"
+      }
+    }
+  },
+  "manifest": {
+    "description": "Streamujte hudbu, personalizované odporúčania a bezstratový FLAC z KION Music – vrátane rádia Moja vlna a synchronizácie knižnice."
+  }
+}

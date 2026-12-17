@@ -1,0 +1,161 @@
+{
+  "config_entries": {
+    "token": {
+      "label": "KION Music-token",
+      "description": "Ange ditt KION Music OAuth-token. Se dokumentationen för information om hur du hämtar det."
+    },
+    "quality": {
+      "label": "Ljudkvalitet",
+      "description": "Välj önskad ljudkvalitet.",
+      "options": {
+        "efficient": "Effektiv (AAC ~64 kbps)",
+        "balanced": "Balanserad (AAC ~192 kbit/s)",
+        "high": "Hög (MP3 ~320 kbps)",
+        "superb": "Superb (FLAC förlustfri)"
+      }
+    },
+    "my_wave_max_tracks": {
+      "label": "Maximalt antal låtar i My Mix",
+      "description": "Maximalt antal låtar som hämtas till spellistan My Mix. Med lägre värden går inläsningen snabbare, men färre låtar hämtas. Standardvärdet är 150."
+    },
+    "liked_tracks_max_tracks": {
+      "label": "Maximalt antal Gilla-markerade låtar",
+      "description": "Maximalt antal låtar som visas i den virtuella spellistan Gilla-markerade låtar. Högre värden kan öka inläsningstiden avsevärt. Med lägre värden går inläsningen snabbare. Standardvärdet är 500."
+    },
+    "transport": {
+      "label": "Transport för ljudströmning",
+      "description": "Så här hämtas ljud från KION Music. ”Raw” (okrypterat) är standardinställningen; växla till ”Encrypted” (AES-CTR) endast om låtarna inte kan spelas upp med inställningen ”Raw”.",
+      "options": {
+        "raw": "Rå (okrypterad)",
+        "encraw": "Krypterad (AES-CTR)"
+      }
+    },
+    "codecs": {
+      "label": "Kodeköverstyrning",
+      "description": "Kommaseparerad kodeklista som ersätter de kvalitetsbaserade standardvärdena. Lämna tomt för att använda standardvärdena. Exempel: 'flac-mp4,flac,aac-mp4,aac,mp3'."
+    },
+    "base_url": {
+      "label": "API-bas-URL",
+      "description": "API-slutpunktens bas-URL. Ändra bara om KION Music byter API-slutpunkt. Standard: {0}"
+    }
+  },
+  "setup_flow": {
+    "user": {
+      "title": "Anslut till KION Music",
+      "description": "Music Assistant behöver din personliga OAuth-token för KION Music för att nå ditt konto och bibliotek."
+    }
+  },
+  "errors": {
+    "login_failed": "Det gick inte att logga in på KION Music med den här token. Läs dokumentationen om hur du hämtar en ny OAuth-token."
+  },
+  "media": {
+    "folder": {
+      "my_wave": {
+        "name": "Min mix"
+      },
+      "for_you": {
+        "name": "För dig"
+      },
+      "collection": {
+        "name": "Samling"
+      },
+      "my_waves_set": {
+        "name": "AI-mixar"
+      },
+      "pinned": {
+        "name": "Fästa"
+      },
+      "history": {
+        "name": "Lyssningshistorik"
+      },
+      "load_more": {
+        "name": "Ladda fler"
+      },
+      "picks": {
+        "name": "Utvalt"
+      },
+      "mixes": {
+        "name": "Mixar"
+      },
+      "waves_landing": {
+        "name": "Utvalda mixar"
+      },
+      "my_waves": {
+        "name": "Personligt"
+      },
+      "my_favorites": {
+        "name": "Mina favoriter"
+      },
+      "my_artists": {
+        "name": "Mina artister"
+      },
+      "my_albums": {
+        "name": "Mina album"
+      },
+      "my_playlists": {
+        "name": "Mina spellistor"
+      },
+      "mood": {
+        "name": "Stämning"
+      },
+      "activity": {
+        "name": "Aktivitet"
+      },
+      "genres": {
+        "name": "Genrer"
+      },
+      "genre": {
+        "name": "Genrer"
+      },
+      "local": {
+        "name": "Lokalt"
+      },
+      "top": {
+        "name": "Topplistor"
+      },
+      "newbies": {
+        "name": "Efter genre"
+      }
+    },
+    "playlist": {
+      "my_wave": {
+        "name": "Min mix"
+      },
+      "liked_tracks": {
+        "name": "Mina favoriter"
+      }
+    },
+    "recommendations": {
+      "my_wave": {
+        "name": "Min mix"
+      },
+      "made_for_you": {
+        "name": "Utvalt för dig"
+      },
+      "chart": {
+        "name": "Topplista"
+      },
+      "new_releases": {
+        "name": "Nya utgåvor"
+      },
+      "new_playlists": {
+        "name": "Nya spellistor"
+      },
+      "top_picks": {
+        "name": "Utvalt"
+      },
+      "mood_mix": {
+        "name": "Stämningsmix"
+      },
+      "activity_mix": {
+        "name": "Aktivitetsmix"
+      },
+      "seasonal_mix": {
+        "name": "Säsong: {0}"
+      }
+    }
+  },
+  "manifest": {
+    "description": "Strömma musik, personliga rekommendationer och förlustfri FLAC från KION Music – inklusive My Wave-radio och bibliotekssynkronisering."
+  }
+}

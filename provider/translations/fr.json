@@ -1,0 +1,14 @@
+{
+  "media": {
+    "folder": {
+      "newbies": {
+        "name": "Par genre"
+      }
+    },
+    "recommendations": {
+      "made_for_you": {
+        "name": "Conçus pour vous"
+      }
+    }
+  }
+}

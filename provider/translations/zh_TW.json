@@ -1,0 +1,158 @@
+{
+  "config_entries": {
+    "token": {
+      "label": "KION 音樂權杖",
+      "description": "輸入您的 KION Music OAuth 權杖。請參閱說明文件以了解如何取得。"
+    },
+    "quality": {
+      "label": "音訊品質",
+      "description": "選擇偏好的音訊品質。",
+      "options": {
+        "efficient": "高效率 (AAC ~64kbps)",
+        "balanced": "平衡 (AAC ~192kbps)",
+        "high": "高品質 (MP3 ~320kbps)",
+        "superb": "極佳 (FLAC Lossless)"
+      }
+    },
+    "my_wave_max_tracks": {
+      "label": "My Mix 最大曲目數",
+      "description": "My Mix 播放列表的最大擷取曲目數量。數值越低載入越快，但提供的曲目較少。預設值：150。"
+    },
+    "liked_tracks_max_tracks": {
+      "label": "按讚歌曲最大數量",
+      "description": "按讚歌曲虛擬播放列表中顯示的最大曲目數量。數值越高，載入時間可能會顯著增加；數值越低，載入速度越快。預設值：500。"
+    },
+    "transport": {
+      "label": "串流媒體傳輸",
+      "description": "KION Music 的音訊取得方式。預設使用原始（未加密）格式；僅當原始格式無法播放時才切換到加密（AES-CTR）格式。",
+      "options": {
+        "raw": "原始 (未加密)",
+        "encraw": "加密 (AES-CTR)"
+      }
+    },
+    "codecs": {
+      "label": "編解碼器覆蓋",
+      "description": "以逗號分隔的編解碼器列表，用於覆蓋基於品質的預設值。保留空白則使用預設值。例如：'flac-mp4,flac,aac-mp4,aac,mp3'。"
+    },
+    "base_url": {
+      "label": "API 基礎網址",
+      "description": "API 端點基礎網址。僅在 KION Music 更改其 API 端點時才需修改。預設值：{0}"
+    }
+  },
+  "setup_flow": {
+    "user": {
+      "title": "連接至 KION Music",
+      "description": "Music Assistant 需要您的個人 KION Music OAuth 權杖才能存取您的帳號與資料庫。"
+    }
+  },
+  "errors": {
+    "login_failed": "無法使用此權杖登入 KION Music。請參閱說明文件以了解如何取得新的 OAuth 權杖。"
+  },
+  "media": {
+    "folder": {
+      "for_you": {
+        "name": "為你推薦"
+      },
+      "collection": {
+        "name": "收藏"
+      },
+      "my_waves_set": {
+        "name": "AI 混音集"
+      },
+      "pinned": {
+        "name": "置頂"
+      },
+      "history": {
+        "name": "聆聽歷史"
+      },
+      "load_more": {
+        "name": "載入更多"
+      },
+      "picks": {
+        "name": "精選"
+      },
+      "mixes": {
+        "name": "混音"
+      },
+      "waves_landing": {
+        "name": "精選混合"
+      },
+      "my_waves": {
+        "name": "個人"
+      },
+      "my_favorites": {
+        "name": "我的收藏夾"
+      },
+      "my_artists": {
+        "name": "我的藝人"
+      },
+      "my_albums": {
+        "name": "我的專輯"
+      },
+      "my_playlists": {
+        "name": "我的播放列表"
+      },
+      "mood": {
+        "name": "情緒"
+      },
+      "activity": {
+        "name": "活動"
+      },
+      "era": {
+        "name": "時代"
+      },
+      "epoch": {
+        "name": "時代"
+      },
+      "genres": {
+        "name": "類型"
+      },
+      "genre": {
+        "name": "類型"
+      },
+      "local": {
+        "name": "本地"
+      },
+      "top": {
+        "name": "熱門"
+      },
+      "newbies": {
+        "name": "按類型"
+      }
+    },
+    "playlist": {
+      "liked_tracks": {
+        "name": "我的收藏夾"
+      }
+    },
+    "recommendations": {
+      "made_for_you": {
+        "name": "為您打造"
+      },
+      "chart": {
+        "name": "圖表"
+      },
+      "new_releases": {
+        "name": "新發行"
+      },
+      "new_playlists": {
+        "name": "新播放列表"
+      },
+      "top_picks": {
+        "name": "精選推薦"
+      },
+      "mood_mix": {
+        "name": "心情混音"
+      },
+      "activity_mix": {
+        "name": "活動混合"
+      },
+      "seasonal_mix": {
+        "name": "季節性：{0}"
+      }
+    }
+  },
+  "manifest": {
+    "description": "透過 KION Music 串流音樂、獲取個人化推薦，以及無損 FLAC 音質 — 包含 My Wave 電台與資料庫同步功能。"
+  }
+}
