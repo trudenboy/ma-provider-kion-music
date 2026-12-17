@@ -1,0 +1,17 @@
+{
+  "media": {
+    "folder": {
+      "my_favorites": {
+        "name": "My Favourites"
+      }
+    },
+    "playlist": {
+      "liked_tracks": {
+        "name": "My Favourites"
+      }
+    }
+  },
+  "manifest": {
+    "description": "Stream music, personalised recommendations, and lossless FLAC from KION Music — including My Wave radio and library sync."
+  }
+}

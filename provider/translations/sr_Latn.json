@@ -1,0 +1,164 @@
+{
+  "config_entries": {
+    "token": {
+      "label": "„KION Music“ token",
+      "description": "Unesite vaš „KION Music OAuth“ token. Pogledajte dokumentaciju o tome kako da ga preuzmete."
+    },
+    "quality": {
+      "label": "Kvalitet zvuka",
+      "description": "Izaberite željeni kvalitet zvuka.",
+      "options": {
+        "efficient": "Ekonomičan (AAC ~64kbps)",
+        "balanced": "Izbalansiran (AAC ~192kbps)",
+        "high": "Visok (MP3 ~320kbps)",
+        "superb": "Vrhunski (FLAC Lossless)"
+      }
+    },
+    "my_wave_max_tracks": {
+      "label": "Maksimalan broj numera za Moj miks",
+      "description": "Maksimalan broj numera koji se preuzima za plejlistu „Moj miks”. Manje vrednosti se učitavaju brže, ali pružaju manje numera. Podrazumevano: 150."
+    },
+    "liked_tracks_max_tracks": {
+      "label": "Maksimalan broj numera za Sviđene numere",
+      "description": "Maksimalan broj numera koji se prikazuje u virtuelnoj plejlisti „Sviđene numere”. Više vrednosti mogu značajno produžiti vreme učitavanja. Manje vrednosti se učitavaju brže. Podrazumevano: 500."
+    },
+    "transport": {
+      "label": "Prenos strimovanja",
+      "description": "Kako se zvuk preuzima sa servisa KION Music. Sirovi (nešifrovani) je podrazumevan; prebacite na Šifrovani (AES-CTR) samo ako se numere ne reprodukuju sa opcijom Sirovi.",
+      "options": {
+        "raw": "Izvorno (nešifrovano)",
+        "encraw": "Šifrovano (AES-CTR)"
+      }
+    },
+    "codecs": {
+      "label": "Izmena kodeka",
+      "description": "Zarezom odvojena lista kodeka za izmenu podrazumevanih podešavanja zasnovanih na kvalitetu. Ostavite prazno za korišćenje podrazumevanih vrednosti. Primer: 'flac-mp4,flac,aac-mp4,aac,mp3'."
+    },
+    "base_url": {
+      "label": "Osnovna URL adresa za API",
+      "description": "Osnovna veb adresa (URL) za API krajnju tačku. Menite samo ako KION Music promeni svoju API krajnju tačku. Podrazumevano: {0}"
+    }
+  },
+  "setup_flow": {
+    "user": {
+      "title": "Povezivanje na KION Music",
+      "description": "Platformi Music Assistant je potreban vaš lični KION Music OAuth token kako bi pristupila vašem nalogu i biblioteci."
+    }
+  },
+  "errors": {
+    "login_failed": "Prijava na KION Music sa ovim tokenom nije uspela. Pogledajte dokumentaciju o tome kako da nabavite novi OAuth token."
+  },
+  "media": {
+    "folder": {
+      "my_wave": {
+        "name": "Moj miks"
+      },
+      "for_you": {
+        "name": "Za vas"
+      },
+      "collection": {
+        "name": "Kolekcija"
+      },
+      "my_waves_set": {
+        "name": "AI kompleti mikseva"
+      },
+      "pinned": {
+        "name": "Zakačene stavke / Pinovano"
+      },
+      "history": {
+        "name": "Istorija slušanja"
+      },
+      "load_more": {
+        "name": "Učitajte još"
+      },
+      "picks": {
+        "name": "Izbor za vas"
+      },
+      "mixes": {
+        "name": "Miksevi"
+      },
+      "waves_landing": {
+        "name": "Izdvojeni miksevi"
+      },
+      "my_waves": {
+        "name": "Moja muzika"
+      },
+      "my_favorites": {
+        "name": "Omiljene numere"
+      },
+      "my_artists": {
+        "name": "Moji izvođači"
+      },
+      "my_albums": {
+        "name": "Moji albumi"
+      },
+      "my_playlists": {
+        "name": "Moje plejliste"
+      },
+      "mood": {
+        "name": "Raspoloženje"
+      },
+      "activity": {
+        "name": "Za aktivnosti"
+      },
+      "epoch": {
+        "name": "Ere / Vremenski periodi"
+      },
+      "genres": {
+        "name": "Žanrovi"
+      },
+      "genre": {
+        "name": "Žanrovi"
+      },
+      "local": {
+        "name": "Lokalno"
+      },
+      "top": {
+        "name": "Top-liste"
+      },
+      "newbies": {
+        "name": "Po žanrovima"
+      }
+    },
+    "playlist": {
+      "my_wave": {
+        "name": "Moj miks"
+      },
+      "liked_tracks": {
+        "name": "Omiljene numere"
+      }
+    },
+    "recommendations": {
+      "my_wave": {
+        "name": "Moj miks"
+      },
+      "made_for_you": {
+        "name": "Kreirano za vas"
+      },
+      "chart": {
+        "name": "Top-lista"
+      },
+      "new_releases": {
+        "name": "Nova izdanja"
+      },
+      "new_playlists": {
+        "name": "Nove plejliste"
+      },
+      "top_picks": {
+        "name": "Najbolji izbor"
+      },
+      "mood_mix": {
+        "name": "Miks za raspoloženje"
+      },
+      "activity_mix": {
+        "name": "Miks za aktivnosti"
+      },
+      "seasonal_mix": {
+        "name": "Sezonski miks: {0}"
+      }
+    }
+  },
+  "manifest": {
+    "description": "Strimujte muziku, personalizovane preporuke i FLAC kvalitet bez gubitaka sa servisa KION Music – uključujući radio „My Wave“ i sinhronizaciju biblioteke."
+  }
+}

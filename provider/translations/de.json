@@ -1,0 +1,152 @@
+{
+  "config_entries": {
+    "token": {
+      "label": "KION Musik-Token",
+      "description": "Gib deinen KION Music OAuth-Token ein. Informationen dazu, wie du diesen erhältst, findest du in der Dokumentation."
+    },
+    "quality": {
+      "label": "Audioqualität",
+      "description": "Wähle die gewünschte Audioqualität aus.",
+      "options": {
+        "efficient": "Effizient (AAC ~64 kbit/s)",
+        "balanced": "Ausgewogen (AAC ~192 kbit/s)",
+        "high": "Hoch (MP3 ~320 kbit/s)",
+        "superb": "Hervorragend (FLAC, verlustfrei)"
+      }
+    },
+    "my_wave_max_tracks": {
+      "label": "Maximale Anzahl von Titeln in 'Mein Mix'",
+      "description": "Maximale Anzahl der Titel, die für die 'Mein Mix'-Wiedergabeliste abgerufen werden sollen. Bei niedrigeren Werten wird die Liste schneller geladen, enthält jedoch weniger Titel. Standard: 150."
+    },
+    "liked_tracks_max_tracks": {
+      "label": "Maximale Anzahl an Geliketen Titeln",
+      "description": "Maximale Anzahl der Titel, die in der virtuellen Wiedergabeliste Gelikete Titel angezeigt werden sollen. Höhere Werte können die Ladezeit erheblich verlängern. Niedrigere Werte werden schneller geladen. Standard: 500."
+    },
+    "transport": {
+      "label": "Streaming-Transport",
+      "description": "So werden Audiodateien von KION Music abgerufen. Standardmäßig ist „Raw“ (unverschlüsselt) eingestellt; wechsele nur dann zu „Encrypted“ (AES-CTR), wenn die Titel im Modus „Raw“ nicht abgespielt werden können.",
+      "options": {
+        "raw": "Rohdaten (unverschlüsselt)",
+        "encraw": "Verschlüsselt (AES-CTR)"
+      }
+    },
+    "codecs": {
+      "label": "Codecs überschreiben",
+      "description": "Durch Kommas getrennte Codec-Liste zum Überschreiben der qualitätsbasierten Standardeinstellungen. Leer lassen, um die Standardeinstellungen zu verwenden. Beispiel: „flac-mp4,flac,aac-mp4,aac,mp3“."
+    },
+    "base_url": {
+      "label": "API-Basis-URL",
+      "description": "Basis-URL des API-Endpunkts. Nur ändern, wenn KION Music seinen API-Endpunkt ändert. Standard: {0}"
+    }
+  },
+  "setup_flow": {
+    "user": {
+      "title": "Mit KION Music verbinden",
+      "description": "Music Assistant benötigt deinen persönlichen KION Music-OAuth-Token, um auf dein Konto und deine Bibliothek zugreifen zu können."
+    }
+  },
+  "errors": {
+    "login_failed": "Die Anmeldung bei KION Music mit diesem Token war nicht möglich. Informationen dazu, wie du einen neuen OAuth-Token erhältst, findest du in der Dokumentation."
+  },
+  "media": {
+    "folder": {
+      "my_wave": {
+        "name": "Mein Mix"
+      },
+      "for_you": {
+        "name": "Für dich"
+      },
+      "collection": {
+        "name": "Sammlung"
+      },
+      "my_waves_set": {
+        "name": "KI-Mix-Sets"
+      },
+      "pinned": {
+        "name": "Angepinnt"
+      },
+      "history": {
+        "name": "Hörverlauf"
+      },
+      "load_more": {
+        "name": "Mehr laden"
+      },
+      "picks": {
+        "name": "Auswahl"
+      },
+      "waves_landing": {
+        "name": "Empfohlene Mixes"
+      },
+      "my_waves": {
+        "name": "Persönlich"
+      },
+      "my_favorites": {
+        "name": "Meine Favoriten"
+      },
+      "my_artists": {
+        "name": "Meine Interpreten"
+      },
+      "my_albums": {
+        "name": "Meine Alben"
+      },
+      "my_playlists": {
+        "name": "Meine Wiedergabelisten"
+      },
+      "mood": {
+        "name": "Stimmung"
+      },
+      "activity": {
+        "name": "Aktivität"
+      },
+      "era": {
+        "name": "Ära"
+      },
+      "epoch": {
+        "name": "Ära"
+      },
+      "local": {
+        "name": "Lokal"
+      },
+      "newbies": {
+        "name": "Nach Genre"
+      }
+    },
+    "playlist": {
+      "my_wave": {
+        "name": "Mein Mix"
+      },
+      "liked_tracks": {
+        "name": "Meine Favoriten"
+      }
+    },
+    "recommendations": {
+      "my_wave": {
+        "name": "Mein Mix"
+      },
+      "made_for_you": {
+        "name": "Für dich gemacht"
+      },
+      "new_releases": {
+        "name": "Neuerscheinungen"
+      },
+      "new_playlists": {
+        "name": "Neue Wiedergabelisten"
+      },
+      "top_picks": {
+        "name": "Top-Auswahl"
+      },
+      "mood_mix": {
+        "name": "Stimmungsmix"
+      },
+      "activity_mix": {
+        "name": "Aktivitätenmix"
+      },
+      "seasonal_mix": {
+        "name": "Saisonal: {0}"
+      }
+    }
+  },
+  "manifest": {
+    "description": "Musik-Streaming, personalisierte Empfehlungen und verlustfreies FLAC von KION Music – einschließlich My Wave Radio und Bibliothekssynchronisierung."
+  }
+}

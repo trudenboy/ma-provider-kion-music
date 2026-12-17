@@ -1,0 +1,7 @@
+{
+  "config_entries": {
+    "base_url": {
+      "description": "API 端点基本 URL。仅当 KION Music 更改其 API 端点时才需要更改。默认值： {0}"
+    }
+  }
+}

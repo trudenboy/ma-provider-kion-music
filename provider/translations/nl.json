@@ -1,0 +1,153 @@
+{
+  "config_entries": {
+    "token": {
+      "description": "Voer je KION Music OAuth-token in. Bekijk de documentatie voor informatie over waar je deze kunt vinden."
+    },
+    "quality": {
+      "label": "Geluidskwaliteit",
+      "description": "Kies de gewenste geluidskwaliteit.",
+      "options": {
+        "efficient": "Efficiënt (AAC ~64 kbps)",
+        "balanced": "Gebalanceerd (AAC ~192 kbps)",
+        "high": "Hoog (MP3 ~320 kbps)",
+        "superb": "Uitstekend (FLAC Lossless)"
+      }
+    },
+    "my_wave_max_tracks": {
+      "label": "My Mix maximale aantal nummers",
+      "description": "Het maximale aantal nummers dat moet worden opgehaald voor de 'Mijn Mix' afspeellijst. Lagere waarden laden sneller, maar leveren minder nummers op. Standaard: 150."
+    },
+    "liked_tracks_max_tracks": {
+      "label": "Maximale aantal Gelikete Nummers",
+      "description": "Het maximale aantal nummers dat wordt weergegeven in de virtuele afspeellijst 'Gelikete Nummers'. Hogere waarden kunnen de laadtijd aanzienlijk verlengen. Lagere waarden laden sneller. Standaard: 500."
+    },
+    "transport": {
+      "description": "Transportmodus voor audiostreaming. 'raw' — directe, onversleutelde stream (standaard). 'encraw' — AES-CTR-versleutelde stream (terugvaloptie).",
+      "options": {
+        "raw": "Raw (onversleuteld)",
+        "encraw": "Versleuteld (AES-CTR)"
+      }
+    },
+    "codecs": {
+      "label": "Codecs overschrijven",
+      "description": "Een door komma's gescheiden lijst met codecs om de standaardinstellingen op basis van kwaliteit te overschrijven. Laat dit veld leeg om de standaardinstellingen te gebruiken. Voorbeeld: 'flac-mp4,flac,aac-mp4,aac,mp3'."
+    },
+    "base_url": {
+      "label": "API-basis-URL",
+      "description": "Basis-URL van het API endpoint. Wijzig deze alleen als KION Music hun API endpoint wijzigt. Standaard: {0}"
+    }
+  },
+  "setup_flow": {
+    "user": {
+      "title": "Maak verbinding met KION Music",
+      "description": "Music Assistant heeft je persoonlijke KION Music OAuth-token nodig om toegang te krijgen tot je account en je muziekbibliotheek."
+    }
+  },
+  "errors": {
+    "login_failed": "Het is niet gelukt om met deze token in te loggen bij KION Music. Raadpleeg de documentatie voor informatie over hoe je een nieuw OAuth-token kunt verkrijgen."
+  },
+  "media": {
+    "folder": {
+      "my_wave": {
+        "name": "Mijn Mix"
+      },
+      "for_you": {
+        "name": "Voor jou"
+      },
+      "collection": {
+        "name": "Collectie"
+      },
+      "pinned": {
+        "name": "Vastgepind"
+      },
+      "history": {
+        "name": "Luistergeschiedenis"
+      },
+      "load_more": {
+        "name": "Meer laden"
+      },
+      "picks": {
+        "name": "Keuzes"
+      },
+      "mixes": {
+        "name": "Mixen"
+      },
+      "waves_landing": {
+        "name": "Uitgelichte Mixen"
+      },
+      "my_waves": {
+        "name": "Persoonlijk"
+      },
+      "my_favorites": {
+        "name": "Mijn Favorieten"
+      },
+      "my_artists": {
+        "name": "Mijn Artiesten"
+      },
+      "my_albums": {
+        "name": "Mijn Albums"
+      },
+      "my_playlists": {
+        "name": "Mijn Afspeellijsten"
+      },
+      "mood": {
+        "name": "Stemming"
+      },
+      "activity": {
+        "name": "Activiteit"
+      },
+      "era": {
+        "name": "Tijdperk"
+      },
+      "epoch": {
+        "name": "Tijdperk"
+      },
+      "local": {
+        "name": "Lokaal"
+      },
+      "newbies": {
+        "name": "Op Genre"
+      }
+    },
+    "playlist": {
+      "my_wave": {
+        "name": "Mijn Mix"
+      },
+      "liked_tracks": {
+        "name": "Mijn Favorieten"
+      }
+    },
+    "recommendations": {
+      "my_wave": {
+        "name": "Mijn Mix"
+      },
+      "made_for_you": {
+        "name": "Voor jou gemaakt"
+      },
+      "chart": {
+        "name": "Lijst"
+      },
+      "new_releases": {
+        "name": "Nieuwe releases"
+      },
+      "new_playlists": {
+        "name": "Nieuwe afspeellijsten"
+      },
+      "top_picks": {
+        "name": "Topkeuzes"
+      },
+      "mood_mix": {
+        "name": "Mood Mix: {0}"
+      },
+      "activity_mix": {
+        "name": "Activity Mix: {0}"
+      },
+      "seasonal_mix": {
+        "name": "Seizoensgebonden: {0}"
+      }
+    }
+  },
+  "manifest": {
+    "description": "Stream muziek, gepersonaliseerde aanbevelingen en lossless FLAC-bestanden vanaf KION Music, inclusief My Wave-radio en synchronisatie met je muziekbibliotheek."
+  }
+}

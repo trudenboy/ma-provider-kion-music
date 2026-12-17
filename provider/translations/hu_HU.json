@@ -1,0 +1,166 @@
+{
+  "config_entries": {
+    "token": {
+      "description": "Adja meg a KION Music OAuth tokenét. A megszerzés módjáról a dokumentációban olvashat."
+    },
+    "quality": {
+      "label": "Hangminőség",
+      "description": "Válassza ki a kívánt hangminőséget.",
+      "options": {
+        "efficient": "Hatékony (AAC ~64kbps)",
+        "balanced": "Kiegyensúlyozott (AAC ~192kbps)",
+        "high": "Magas (MP3 ~320kbps)",
+        "superb": "Kiváló (FLAC veszteségmentes)"
+      }
+    },
+    "my_wave_max_tracks": {
+      "label": "Saját Mix maximális darabszáma",
+      "description": "A Saját Mix lejátszási listához lekérendő számok maximuma. Az alacsonyabb értékek gyorsabban töltődnek be, de kevesebb számot tartalmaznak. Alapértelmezett: 150."
+    },
+    "liked_tracks_max_tracks": {
+      "label": "Kedvelt számok maximális darabszáma",
+      "description": "A kedvelt számok virtuális lejátszási listájában megjelenő számok maximuma. A magasabb értékek jelentősen növelhetik a betöltési időt. Az alacsonyabb értékek gyorsabban töltődnek be. Alapértelmezett: 500."
+    },
+    "transport": {
+      "label": "Streaming átviteli mód",
+      "description": "Hangátviteli mód az audio streaminghez. A 'raw' közvetlen, titkosítatlan streamet jelent (alapértelmezett). Az 'encraw' AES-CTR titkosított streamet jelent (tartalék megoldás).",
+      "options": {
+        "raw": "Nyers (titkosítatlan)",
+        "encraw": "Titkosított (AES-CTR)"
+      }
+    },
+    "codecs": {
+      "label": "Kodek felülbírálás",
+      "description": "Vesszővel elválasztott kodeklista a minőség alapú alapértelmezések felülírásához. Hagyja üresen az alapértelmezett értékek használatához. Példa: 'flac-mp4,flac,aac-mp4,aac,mp3'."
+    },
+    "base_url": {
+      "label": "API alap URL",
+      "description": "Az API végpont alap URL-je. Csak akkor módosítsa, ha a KION Music megváltoztatja az API végpontját. Alapértelmezett: {0}"
+    }
+  },
+  "setup_flow": {
+    "user": {
+      "title": "Csatlakozás a KION Musichoz",
+      "description": "A Music Assistantnak szüksége van az Ön személyes KION Music OAuth-tokenjére a fiók és a könyvtár eléréséhez."
+    }
+  },
+  "errors": {
+    "login_failed": "Nem sikerült bejelentkezni a KION Musicba ezzel a tokennel. Az új OAuth-token beszerzésének módját a dokumentációban találja."
+  },
+  "media": {
+    "folder": {
+      "my_wave": {
+        "name": "Saját mix"
+      },
+      "for_you": {
+        "name": "Önnek ajánljuk"
+      },
+      "collection": {
+        "name": "Gyűjtemény"
+      },
+      "my_waves_set": {
+        "name": "AI mix csomagok"
+      },
+      "pinned": {
+        "name": "Kitűzött"
+      },
+      "history": {
+        "name": "Hallgatási előzmények"
+      },
+      "load_more": {
+        "name": "Több betöltése"
+      },
+      "picks": {
+        "name": "Válogatás"
+      },
+      "mixes": {
+        "name": "Mixek"
+      },
+      "waves_landing": {
+        "name": "Kiemelt mixek"
+      },
+      "my_waves": {
+        "name": "Személyes"
+      },
+      "my_favorites": {
+        "name": "Kedvenceim"
+      },
+      "my_artists": {
+        "name": "Előadóim"
+      },
+      "my_albums": {
+        "name": "Albumaim"
+      },
+      "my_playlists": {
+        "name": "Lejátszási listáim"
+      },
+      "mood": {
+        "name": "Hangulat"
+      },
+      "activity": {
+        "name": "Tevékenység"
+      },
+      "era": {
+        "name": "Korszak"
+      },
+      "epoch": {
+        "name": "Korszak"
+      },
+      "genres": {
+        "name": "Műfajok"
+      },
+      "genre": {
+        "name": "Műfajok"
+      },
+      "local": {
+        "name": "Helyi"
+      },
+      "top": {
+        "name": "Top lista"
+      },
+      "newbies": {
+        "name": "Műfaj szerint"
+      }
+    },
+    "playlist": {
+      "my_wave": {
+        "name": "Saját mix"
+      },
+      "liked_tracks": {
+        "name": "Kedvenceim"
+      }
+    },
+    "recommendations": {
+      "my_wave": {
+        "name": "Saját mix"
+      },
+      "made_for_you": {
+        "name": "Önnek ajánlott"
+      },
+      "chart": {
+        "name": "Slágerlista"
+      },
+      "new_releases": {
+        "name": "Új megjelenések"
+      },
+      "new_playlists": {
+        "name": "Új lejátszási listák"
+      },
+      "top_picks": {
+        "name": "Legjobb válogatás"
+      },
+      "mood_mix": {
+        "name": "Hangulatmix"
+      },
+      "activity_mix": {
+        "name": "Tevékenységmix"
+      },
+      "seasonal_mix": {
+        "name": "Szezonális: {0}"
+      }
+    }
+  },
+  "manifest": {
+    "description": "Streameljen zenét, személyre szabott ajánlásokat és veszteségmentes FLAC tartalmat a KION Music szolgáltatásból – beleértve a My Wave rádiót és a könyvtár szinkronizálását."
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "config_entries": {
+    "token": {
+      "label": "KION Music 토큰",
+      "description": "KION Music OAuth 토큰을 입력하세요. 토큰을 얻는 방법은 문서를 참고하세요."
+    },
+    "quality": {
+      "label": "음질",
+      "description": "선호하는 음질을 선택하세요.",
+      "options": {
+        "efficient": "효율(AAC ~64kbps)",
+        "balanced": "균형(AAC ~192kbps)",
+        "high": "높음(MP3 ~320kbps)",
+        "superb": "최상(FLAC 무손실)"
+      }
+    },
+    "my_wave_max_tracks": {
+      "label": "내 믹스 최대 트랙 수",
+      "description": "내 믹스 재생목록에서 가져올 최대 트랙 수입니다. 값이 작을수록 빨리 로드되지만 트랙 수가 줄어듭니다. 기본값: 150."
+    },
+    "liked_tracks_max_tracks": {
+      "label": "좋아요한 트랙 최대 트랙 수",
+      "description": "좋아요한 트랙 가상 재생목록에 표시할 최대 트랙 수입니다. 값이 클수록 로딩 시간이 크게 늘어날 수 있고, 값이 작을수록 빨리 로드됩니다. 기본값: 500."
+    },
+    "transport": {
+      "label": "스트리밍 전송 방식",
+      "description": "오디오 스트리밍 전송 방식입니다. 'raw' — 암호화하지 않은 직접 스트림(기본값). 'encraw' — AES-CTR로 암호화한 스트림(대체 방식).",
+      "options": {
+        "raw": "Raw(암호화 안 함)",
+        "encraw": "암호화(AES-CTR)"
+      }
+    },
+    "codecs": {
+      "label": "코덱 재정의",
+      "description": "음질별 기본값 대신 사용할 코덱 목록(쉼표로 구분)입니다. 기본값을 사용하려면 비워 두세요. 예: 'flac-mp4,flac,aac-mp4,aac,mp3'."
+    },
+    "base_url": {
+      "label": "API 기본 URL",
+      "description": "API 엔드포인트 기본 URL입니다. KION Music의 API 엔드포인트가 바뀐 경우에만 변경하세요. 기본값: {0}"
+    }
+  },
+  "setup_flow": {
+    "user": {
+      "title": "KION Music에 연결",
+      "description": "Music Assistant가 계정과 라이브러리에 접근하려면 개인 KION Music OAuth 토큰이 필요합니다."
+    }
+  },
+  "errors": {
+    "login_failed": "이 토큰으로 KION Music에 로그인하지 못했습니다. 새 OAuth 토큰을 얻는 방법은 문서를 참고하세요."
+  },
+  "media": {
+    "folder": {
+      "my_wave": {
+        "name": "내 믹스"
+      },
+      "for_you": {
+        "name": "맞춤 추천"
+      },
+      "collection": {
+        "name": "컬렉션"
+      },
+      "my_waves_set": {
+        "name": "AI 믹스 세트"
+      },
+      "pinned": {
+        "name": "고정됨"
+      },
+      "history": {
+        "name": "청취 기록"
+      },
+      "load_more": {
+        "name": "더 보기"
+      },
+      "picks": {
+        "name": "추천 선곡"
+      },
+      "mixes": {
+        "name": "믹스"
+      },
+      "waves_landing": {
+        "name": "추천 믹스"
+      },
+      "my_waves": {
+        "name": "개인"
+      },
+      "my_favorites": {
+        "name": "내 즐겨찾기"
+      },
+      "my_artists": {
+        "name": "내 아티스트"
+      },
+      "my_albums": {
+        "name": "내 앨범"
+      },
+      "my_playlists": {
+        "name": "내 재생목록"
+      },
+      "mood": {
+        "name": "분위기"
+      },
+      "activity": {
+        "name": "활동"
+      },
+      "era": {
+        "name": "시대"
+      },
+      "epoch": {
+        "name": "시대"
+      },
+      "genres": {
+        "name": "장르"
+      },
+      "genre": {
+        "name": "장르"
+      },
+      "local": {
+        "name": "로컬"
+      },
+      "top": {
+        "name": "인기"
+      },
+      "newbies": {
+        "name": "장르별"
+      }
+    },
+    "playlist": {
+      "my_wave": {
+        "name": "내 믹스"
+      },
+      "liked_tracks": {
+        "name": "내 즐겨찾기"
+      }
+    },
+    "recommendations": {
+      "my_wave": {
+        "name": "내 믹스"
+      },
+      "made_for_you": {
+        "name": "나를 위한 추천"
+      },
+      "chart": {
+        "name": "차트"
+      },
+      "new_releases": {
+        "name": "최신 발매"
+      },
+      "new_playlists": {
+        "name": "새 재생목록"
+      },
+      "top_picks": {
+        "name": "인기 추천"
+      },
+      "mood_mix": {
+        "name": "분위기 믹스"
+      },
+      "activity_mix": {
+        "name": "활동 믹스"
+      },
+      "seasonal_mix": {
+        "name": "시즌: {0}"
+      }
+    }
+  },
+  "manifest": {
+    "description": "KION Music의 음악, 개인 맞춤 추천, 무손실 FLAC을 스트리밍합니다. My Wave 라디오와 라이브러리 동기화도 지원합니다."
+  }
+}
